@@ -34,3 +34,5 @@ public struct CommandingFlag { }      // и прямо сейчас занят �
 // состояние забега
 public struct StarvingFlag { }             // пища на нуле
 public struct RunOverFlag { }
+
+public struct ChronicleOpenFlag { }

@@ -291,3 +291,11 @@ public struct MetaTextAttribute
     public string ShownTitle;
     public string ShownBody;
 }
+
+/// <summary>Летопись забега. Не во вьюхе, потому что её читают два окна,
+/// и не в поле системы, потому что это состояние забега.</summary>
+public struct ChronicleAttribute
+{
+    public System.Collections.Generic.List<string> Lines;
+    public int LastDay;
+}

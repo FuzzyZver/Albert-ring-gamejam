@@ -79,6 +79,7 @@ public class EcsInclude : MonoBehaviour
             .OneFrame<CourtOpinionChangeEvent>()
             .OneFrame<CommonsOpinionChangeEvent>()
             .OneFrame<ChronicleEvent>()
+            .OneFrame<ChronicleToggleEvent>()
 
             .OneFrame<EveningChoiceEvent>()
             .OneFrame<PetitionChoiceEvent>()

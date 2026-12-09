@@ -17,7 +17,8 @@ public enum ScreenId
     Evening,
     Night,
     Siege,
-    Epilogue
+    Epilogue,
+    Chronicle
 }
 
 /// <summary>Постройки в замке. Новые дописывать только в конец.</summary>

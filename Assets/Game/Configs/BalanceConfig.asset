@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: BalanceConfig
   m_EditorClassIdentifier: Assembly-CSharp::BalanceConfig
   Difficulty: 5
-  DaysUntilSiege: 12
+  DaysUntilSiege: 0
   LordsCount: 5
   CandidatesCount: 3
   ActionsPerDay: 2

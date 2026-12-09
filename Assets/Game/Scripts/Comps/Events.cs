@@ -67,6 +67,7 @@ public struct ConsequenceEvent
 }
 
 public struct ChronicleEvent { public string Line; }
+public struct ChronicleToggleEvent { }
 
 public struct DeathEvent
 {

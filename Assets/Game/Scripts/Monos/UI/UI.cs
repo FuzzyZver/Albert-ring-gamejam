@@ -35,7 +35,9 @@ public class UI : MonoBehaviour
     public SiegeView Siege;
     public BattleView Battle;
 
-    [Header("Летопись и эпилог")]
-    public ChronicleView Chronicle;
+    [Header("Эпилог")]
     public EpilogueView Epilogue;
+
+    [Header("Летопись")]
+    public ChronicleView Chronicle;
 }

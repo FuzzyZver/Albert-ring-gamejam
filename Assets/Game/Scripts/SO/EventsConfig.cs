@@ -26,6 +26,10 @@ public class EventsConfig : ScriptableObject
     public string DuelWinText =
         "{lord} упал на третьем выпаде. Летопись отметит, что ты был милосерден. Летопись солжёт.";
 
+    [Header("Летопись")]
+    public string DayHeaderFormat = "— День {day} —";
+    public string ChronicleDayHeader(int day) => DayHeaderFormat.Replace("{day}", day.ToString());
+
     public PetitionDefinition[] Petitions = DefaultPetitions();
     public EveningEventDefinition[] EveningEvents = DefaultEveningEvents();
 

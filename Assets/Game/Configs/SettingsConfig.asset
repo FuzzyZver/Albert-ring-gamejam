@@ -12,4 +12,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0651a867d164efb469e2277f79deab87, type: 3}
   m_Name: SettingsConfig
   m_EditorClassIdentifier: Assembly-CSharp::SettingsConfig
-  MetaTextDelay: 0.5
+  MetaTextDelay: 0.3

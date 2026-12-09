@@ -1,29 +1,21 @@
-using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 
-/// <summary>Летопись: последние строки о том, что ты натворил.
-/// Без неё половина матрицы срабатывает молча и выглядит как баг.</summary>
+/// <summary>
+/// Угол экрана: только последняя запись и кнопка «летопись».
+/// Ничего не хранит — весь текст лежит в ChronicleAttribute на забеге,
+/// иначе у одного списка оказалось бы два владельца: угол и окно.
+/// </summary>
 public class ChronicleView : MonoBehaviour
 {
-    [SerializeField] private TMP_Text _text;
-    [SerializeField] private int _maxLines = 6;
+    [SerializeField] private TMP_Text _lastLine;
+    [SerializeField] private Button _openButton;
 
-    private readonly List<string> _lines = new List<string>();
+    public Button OpenButton => _openButton;
 
-    public void Append(string line)
+    public void SetLast(string line)
     {
-        if (string.IsNullOrEmpty(line)) return;
-
-        _lines.Add(line);
-        while (_lines.Count > _maxLines) _lines.RemoveAt(0);
-
-        if (_text != null) _text.text = string.Join("\n", _lines);
-    }
-
-    public void Clear()
-    {
-        _lines.Clear();
-        if (_text != null) _text.text = string.Empty;
+        if (_lastLine != null) _lastLine.text = line ?? string.Empty;
     }
 }

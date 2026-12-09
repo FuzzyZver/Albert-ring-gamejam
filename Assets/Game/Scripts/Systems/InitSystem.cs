@@ -25,7 +25,10 @@ public class InitSystem : Injects, IEcsInitSystem
         {
             view.Init(EcsWorld);
         }
-
+        foreach (CandidateCardView view in UI.CharacterSelect.Cards)
+        {
+            view.Init(EcsWorld);
+        }
         EcsWorld.NewEntity().Get<NewRunEvent>().Seed = GameConfig.BalanceConfig.NextSeed();
     }
 }
